@@ -34,3 +34,6 @@ jobs:
       # Step 5: Run unit tests
       - name: Run tests
         run: npm test
+
+      - name: Build Docker image
+        run: docker build -t taskflow-cicd:${{ github.sha }} .  
